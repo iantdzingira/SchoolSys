@@ -1,0 +1,94 @@
+### Variables
+@baseUrl = http://localhost:5001/api
+@schoolId = 1
+@commonPassword = rikes123
+
+### 1. SuperAdmin
+POST {{baseUrl}}/users
+Content-Type: application/json
+
+{
+    "school_id": {{schoolId}},
+    "username": "admin",
+    "password": "{{commonPassword}}",
+    "role": "SuperAdmin",
+    "first_name": "Ian",
+    "last_name": "Dzingira",
+    "email": "admin@system.com",
+    "date_of_birth": "1980-01-01"
+}
+
+### 2. SchoolHead
+POST {{baseUrl}}/users
+Content-Type: application/json
+
+{
+    "school_id": {{schoolId}},
+    "username": "headmaster",
+    "password": "{{commonPassword}}",
+    "role": "SchoolHead",
+    "first_name": "Aggrey",
+    "last_name": "Machiwenyika",
+    "email": "head@pe.ac.zw",
+    "date_of_birth": "1975-05-15"
+}
+
+### 3. Clerk
+POST {{baseUrl}}/users
+Content-Type: application/json
+
+{
+    "school_id": {{schoolId}},
+    "username": "clerk",
+    "password": "{{commonPassword}}",
+    "role": "Clerk",
+    "first_name": "Sarah",
+    "last_name": "Zuma",
+    "email": "accounts@pe.ac.zw",
+    "date_of_birth": "1990-11-20"
+}
+
+### 4. Teacher
+POST {{baseUrl}}/users
+Content-Type: application/json
+
+{
+    "school_id": {{schoolId}},
+    "username": "teacher",
+    "password": "{{commonPassword}}",
+    "role": "Teacher",
+    "first_name": "John",
+    "last_name": "Moyo",
+    "email": "jmoyo@pe.ac.zw",
+    "date_of_birth": "1985-03-10"
+}
+
+### 5. Student
+POST {{baseUrl}}/users
+Content-Type: application/json
+
+{
+    "school_id": {{schoolId}},
+    "username": "student",
+    "password": "{{commonPassword}}",
+    "role": "Student",
+    "first_name": "Tinashe",
+    "last_name": "Mutasa",
+    "email": "tinashe@student.ac.zw",
+    "date_of_birth": "2010-06-15"
+}
+
+### 6. Parent
+POST {{baseUrl}}/users
+Content-Type: application/json
+
+{
+    "school_id": {{schoolId}},
+    "username": "parent",
+    "password": "{{commonPassword}}",
+    "role": "Parent",
+    "first_name": "Robert",
+    "last_name": "Mutasa",
+    "email": "rob.mutasa@gmail.com",
+    "date_of_birth": "1978-09-25"
+}
